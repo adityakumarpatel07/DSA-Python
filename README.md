@@ -6,9 +6,9 @@
 - [X] **Practice (1 hr):** GFG (School/Basic) par 3 basic input/output aur math problems solve karke GitHub par push karein.
 
 ## 📅 Day 2: Conditionals, Loops & Strings
-- [ ] **Learn (1.5 hr):** `if-elif-else`, `for` aur `while` loops, `break`/`continue`, aur String slicing/methods.
-- [ ] **Practice (1 hr):** GFG par 2 string/loop problems + LeetCode **#412 (Fizz Buzz)** aur **#1108 (Defanging an IP Address)** solve karein.
-- [ ] **GitHub (30 min):** Saare solutions ko clean comments ke saath GitHub par push karein.
+- [X] **Learn (1.5 hr):** `if-elif-else`, `for` aur `while` loops, `break`/`continue`, aur String slicing/methods.
+- [X] **Practice (1 hr):** GFG par 2 string/loop problems + LeetCode **#412 (Fizz Buzz)** aur **#1108 (Defanging an IP Address)** solve karein.
+- [X] **GitHub (30 min):** Saare solutions ko clean comments ke saath GitHub par push karein.
 
 ## 📅 Day 3: Lists & Tuples
 - [ ] **Learn (1.5 hr):** List indexing, slicing, methods (`append`, `pop`, `sort`, `reverse`), aur Tuples ka basic difference.
