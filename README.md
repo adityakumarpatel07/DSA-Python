@@ -1,8 +1,8 @@
 # 🚀 Week 1 Tracker: Python + GitHub Basics (3 Hours/Day)
 
 ## 📅 Day 1: Setup + Python Basics
-- [X] **Learn (1.5 hr):** Variables, Data Types (`int`, `float`, `str`, `bool`), Input/Output, aur Operators.
-- [X] **GitHub (30 min):** `DSA-Python` repo create karein, local folder se connect karein (`git init`, `git remote add`), aur `day1_basics.py` push karein.
+- [ ] **Learn (1.5 hr):** Variables, Data Types (`int`, `float`, `str`, `bool`), Input/Output, aur Operators.
+- [ ] **GitHub (30 min):** `DSA-Python` repo create karein, local folder se connect karein (`git init`, `git remote add`), aur `day1_basics.py` push karein.
 - [ ] **Practice (1 hr):** GFG (School/Basic) par 3 basic input/output aur math problems solve karke GitHub par push karein.
 
 ## 📅 Day 2: Conditionals, Loops & Strings
