@@ -11,9 +11,9 @@
 - [X] **GitHub (30 min):** Saare solutions ko clean comments ke saath GitHub par push karein.
 
 ## 📅 Day 3: Lists & Tuples
-- [ ] **Learn (1.5 hr):** List indexing, slicing, methods (`append`, `pop`, `sort`, `reverse`), aur Tuples ka basic difference.
-- [ ] **Practice (1 hr):** GFG par 2 basic Array/List problems + LeetCode **#1929 (Concatenation of Array)** aur **#1480 (Running Sum of 1d Array)**.
-- [ ] **GitHub (30 min):** Solutions push karein.
+- [X] **Learn (1.5 hr):** List indexing, slicing, methods (`append`, `pop`, `sort`, `reverse`), aur Tuples ka basic difference.
+- [X] **Practice (1 hr):** GFG par 2 basic Array/List problems + LeetCode **#1929 (Concatenation of Array)** aur **#1480 (Running Sum of 1d Array)**.
+- [X] **GitHub (30 min):** Solutions push karein.
 
 ## 📅 Day 4: Dictionaries, Sets & Comprehensions
 - [ ] **Learn (1.5 hr):** Dictionary (`get()`, `items()`, `keys()`, frequency counting), Sets (`add`, `in` lookup), aur List/Dict Comprehensions.
