@@ -16,9 +16,9 @@
 - [X] **GitHub (30 min):** Solutions push karein.
 
 ## 📅 Day 4: Dictionaries, Sets & Comprehensions
-- [ ] **Learn (1.5 hr):** Dictionary (`get()`, `items()`, `keys()`, frequency counting), Sets (`add`, `in` lookup), aur List/Dict Comprehensions.
-- [ ] **Practice (1 hr):** GFG par 2 basic Hashing problems + LeetCode **#1512 (Number of Good Pairs)** aur **#771 (Jewels and Stones)**.
-- [ ] **GitHub (30 min):** Solutions push karein.
+- [X] **Learn (1.5 hr):** Dictionary (`get()`, `items()`, `keys()`, frequency counting), Sets (`add`, `in` lookup), aur List/Dict Comprehensions.
+- [X] **Practice (1 hr):** GFG par 2 basic Hashing problems + LeetCode **#1512 (Number of Good Pairs)** aur **#771 (Jewels and Stones)**.
+- [X] **GitHub (30 min):** Solutions push karein.
 
 ## 📅 Day 5: Functions & Exception Handling
 - [ ] **Learn (1.5 hr):** Functions (`def`, `return`, default arguments, `*args`, `**kwargs`), `lambda`, aur basic `try-except`.
