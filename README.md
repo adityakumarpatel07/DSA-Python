@@ -21,9 +21,9 @@
 - [X] **GitHub (30 min):** Solutions push karein.
 
 ## 📅 Day 5: Functions & Exception Handling
-- [ ] **Learn (1.5 hr):** Functions (`def`, `return`, default arguments, `*args`, `**kwargs`), `lambda`, aur basic `try-except`.
-- [ ] **Practice (1 hr):** Day 2–4 ke apne codes ko clean functions me convert karein + LeetCode par 2 Easy problems solve karein.
-- [ ] **GitHub (30 min):** Updated codes push karein.
+- [X] **Learn (1.5 hr):** Functions (`def`, `return`, default arguments, `*args`, `**kwargs`), `lambda`, aur basic `try-except`.
+- [X] **Practice (1 hr):** Day 2–4 ke apne codes ko clean functions me convert karein + LeetCode par 2 Easy problems solve karein.
+- [X] **GitHub (30 min):** Updated codes push karein.
 
 ## 📅 Day 6: Python OOPs (Part 1)
 - [ ] **Learn (1.5 hr):** Classes, Objects, `__init__()`, `self`, Instance attributes vs. Class variables, aur Methods.
