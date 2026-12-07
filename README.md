@@ -26,9 +26,9 @@
 - [X] **GitHub (30 min):** Updated codes push karein.
 
 ## 📅 Day 6: Python OOPs (Part 1)
-- [ ] **Learn (1.5 hr):** Classes, Objects, `__init__()`, `self`, Instance attributes vs. Class variables, aur Methods.
-- [ ] **Build (1 hr):** Ek mini console program banayein—jaise `BankAccount` ya `StudentManager` class (deposit, withdraw, check balance methods ke saath).
-- [ ] **GitHub (30 min):** `oops_practice.py` push karein.
+- [X] **Learn (1.5 hr):** Classes, Objects, `__init__()`, `self`, Instance attributes vs. Class variables, aur Methods.
+- [X] **Build (1 hr):** Ek mini console program banayein—jaise `BankAccount` ya `StudentManager` class (deposit, withdraw, check balance methods ke saath).
+- [X] **GitHub (30 min):** `oops_practice.py` push karein.
 
 ## 📅 Day 7: Python OOPs (Part 2) + Weekly Review
 - [ ] **Learn (1.5 hr):** Inheritance, Method Overriding (Polymorphism), aur magic methods (`__str__`, `__len__`).
