@@ -31,6 +31,6 @@
 - [X] **GitHub (30 min):** `oops_practice.py` push karein.
 
 ## 📅 Day 7: Python OOPs (Part 2) + Weekly Review
-- [ ] **Learn (1.5 hr):** Inheritance, Method Overriding (Polymorphism), aur magic methods (`__str__`, `__len__`).
-- [ ] **Organize (1 hr):** Apne `DSA-Python` repo me folders arrange karein (`01-Basics`, `02-Lists-Strings`, `03-Hashing`, `04-OOPs`) aur ek `.gitignore` file add karein.
-- [ ] **Review (30 min):** Week 1 ke saare ticked checkboxes check karein aur jo topic weak laga ho usko revise karein.
+- [X] **Learn (1.5 hr):** Inheritance, Method Overriding (Polymorphism), aur magic methods (`__str__`, `__len__`).
+- [X] **Organize (1 hr):** Apne `DSA-Python` repo me folders arrange karein (`01-Basics`, `02-Lists-Strings`, `03-Hashing`, `04-OOPs`) aur ek `.gitignore` file add karein.
+- [X] **Review (30 min):** Week 1 ke saare ticked checkboxes check karein aur jo topic weak laga ho usko revise karein.
