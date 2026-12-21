@@ -39,9 +39,9 @@
 # 🚀 Week 2 Tracker: Core DSA Foundations (3 Hours/Day)
 
 ## 📅 Day 8: Time & Space Complexity (Big-O Notation)
-- [ ] **Learn (1.5 hr):** $O(1)$, $O(\log N)$, $O(N)$, $O(N \log N)$, $O(N^2)$ aur constraints ($N \le 10^5$) dekh kar sahi approach chunna.
-- [ ] **Practice (1 hr):** Apne Week 1 ke 4–5 solutions ki Time & Space complexity dry-run karke verify karein.
-- [ ] **GitHub (30 min):** `04-DSA-Foundations` folder banakar `day8_complexity.md` ya notes push karein.
+- [X] **Learn (1.5 hr):** $O(1)$, $O(\log N)$, $O(N)$, $O(N \log N)$, $O(N^2)$ aur constraints ($N \le 10^5$) dekh kar sahi approach chunna.
+- [X] **Practice (1 hr):** Apne Week 1 ke 4–5 solutions ki Time & Space complexity dry-run karke verify karein.
+- [X] **GitHub (30 min):** `04-DSA-Foundations` folder banakar `day8_complexity.md` ya notes push karein.
 
 ## 📅 Day 9: Basic Math & Recursion (Deep Dive)
 - [ ] **Learn (1.5 hr):** Base case, recursive tree, stack overflow, GCD/LCM aur Palindrome logic.
