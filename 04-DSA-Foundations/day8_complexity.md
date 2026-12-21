@@ -34,3 +34,4 @@
 | **Prime Number (GFG)** | Loop till `sqrt(N)` | `O(sqrt(N))` | `O(1)` | `n <= 1` edge case handled |
 | **Fibonacci (#509)** | Basic recursion | `O(2^N)` | `O(N)` | Stack space `O(N)`; optimal loop → `O(N)` |
 | **Power of Two (#231)** | `while 2**i <= n` | `O(log N)` | `O(1)` | Bitwise trick → `O(1)` |
+#stnarsntsr ntpst srntu
