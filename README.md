@@ -44,9 +44,9 @@
 - [X] **GitHub (30 min):** `04-DSA-Foundations` folder banakar `day8_complexity.md` ya notes push karein.
 
 ## 📅 Day 9: Basic Math & Recursion (Deep Dive)
-- [ ] **Learn (1.5 hr):** Base case, recursive tree, stack overflow, GCD/LCM aur Palindrome logic.
-- [ ] **Practice (1 hr):** GFG (*GCD of two numbers*, *Print 1 to N without loop*) + LeetCode **#9 (Palindrome Number)** aur **#125 (Valid Palindrome)**.
-- [ ] **GitHub (30 min):** `day9_math_recursion.py` push karein.
+- [X] **Learn (1.5 hr):** Base case, recursive tree, stack overflow, GCD/LCM aur Palindrome logic.
+- [X] **Practice (1 hr):** GFG (*GCD of two numbers*, *Print 1 to N without loop*) + LeetCode **#9 (Palindrome Number)** aur **#125 (Valid Palindrome)**.
+- [X] **GitHub (30 min):** `day9_math_recursion.py` push karein.
 
 ## 📅 Day 10: Arrays — Two Pointers Pattern
 - [ ] **Learn (1.5 hr):** In-place array modification aur $O(1)$ extra space Two Pointers pattern.
